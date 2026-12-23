@@ -1,6 +1,6 @@
 # Texnik tahlil va reja
 
-Holat: **dastlabki, kod yozish tasdiqlanmagan**. Sana: 2026-12-23.
+Holat: tahlil dastlabki (transkriptlar olinmagan). Qaror: **avval veb-studiya, Telegram bot keyinroq**. Sana: 2026-12-23.
 
 Belgilar:
 - **[K]** — jonli saytda yoki video tavsifida bevosita ko'rilgan
@@ -140,6 +140,12 @@ Har bir AI xizmat alohida adapter ortida turadi, provayderni almashtirish mumkin
 
 Tuzilma va xatti-harakat qayta yaratiladi. Quyidagilar **olinmaydi**: `qilichbek.com` nomi, muallif yuzi tushgan hero video, bot va kontaktlar. O'z brendingiz, matnlaringiz va videongiz qo'yiladi.
 
+### Landing namunadan nimasi bilan farq qiladi
+- Chegirma banneri, chizilgan narxlar va sovg'a yo'q: haqiqiy aksiya bo'lganda qo'shiladi
+- "Keyslar" va kompaniya ma'lumotlari yo'q: namunada ham bo'sh shablon, haqiqiy ma'lumot kelganda qo'shiladi
+- Hero'da video o'rnida chizma; arizadan keyin Telegram o'rniga hisob ochish taklif qilinadi
+- Meta Pixel ulanmagan
+
 ## 11. Bosqichlar
 
 Har bosqich testdan o'tmaguncha keyingisi boshlanmaydi.
@@ -158,11 +164,11 @@ Har bosqich testdan o'tmaguncha keyingisi boshlanmaydi.
 | 9 | Telegram bot va mini app | Transkriptdan keyin aniqlanadi |
 | 10 | Deploy, monitoring | Yakuniy tekshiruv |
 
-0-bosqich birinchi: o'zbekcha ovoz sifati yetmasa, mahsulotning asosi o'zgaradi.
+Bajarildi: 1, 2, 3 va 8 dan arizalar bo'limi. 0-bosqich API kalitlarini kutmoqda; 4-bosqich undan oldin boshlanmaydi: o'zbekcha ovoz sifati yetmasa, mahsulotning asosi o'zgaradi.
 
 ## 12. Ochiq savollar
 
-1. Mahsulot shakli: o'zi ishlaydigan veb-studiya, Telegram xizmat yoki ikkalasi?
+1. ~~Mahsulot shakli~~ — hal qilindi: avval veb-studiya, Telegram bot keyinroq
 2. 2- va 3-kun transkriptlari
 3. Brend nomi
 4. To'lov: Payme yoki Click, merchant shartnoma bormi?
