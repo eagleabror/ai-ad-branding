@@ -29,3 +29,13 @@ npm run build
 ## Production
 `npm run build`, so'ng `NODE_ENV=production`, `MONGODB_URI`, `WEB_ORIGINS`, `WEB_DIST=../web/dist` bilan `npm run start -w @app/api`.
 Production'da cookie faqat HTTPS orqali ishlaydi. Proksi ortida `TRUST_PROXY` ni to'g'ri qo'ying.
+
+### Cloudflare
+Sayt va API bitta Worker'da ishlaydi (`apps/web/cloudflare.config.ts`). Express ilovasi Durable Object ichida, MongoDB esa tashqarida (masalan, Atlas) turadi.
+
+```bash
+npx cf auth login                # apps/web ichida
+npm run deploy -w @app/web
+```
+
+`MONGODB_URI` ni Cloudflare panelida Worker sozlamalariga Secret sifatida qo'shing; kodga yoki repoga yozmang.

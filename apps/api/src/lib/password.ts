@@ -1,8 +1,9 @@
 import { randomBytes, scrypt, timingSafeEqual } from 'node:crypto';
 
-const N = 2 ** 17;
+// OWASP tavsiya qilgan juftlik; 16 MB xotira ishlatadi (Workers chegarasi 128 MB).
+const N = 2 ** 14;
 const R = 8;
-const P = 1;
+const P = 5;
 const KEY_LENGTH = 32;
 
 function derive(password: string, salt: Buffer): Promise<Buffer> {
@@ -26,8 +27,9 @@ export async function verifyPassword(password: string, stored: string): Promise<
   return timingSafeEqual(await derive(password, salt), key);
 }
 
-const dummyHash = hashPassword(randomBytes(16).toString('hex'));
+let dummyHash: Promise<string> | undefined;
 /** Foydalanuvchi topilmaganda ham bir xil vaqt sarflaydi. */
 export async function burnPasswordCheck(password: string): Promise<void> {
+  dummyHash ??= hashPassword(randomBytes(16).toString('hex'));
   await verifyPassword(password, await dummyHash);
 }

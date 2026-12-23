@@ -3,12 +3,16 @@ import './styles.css';
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import { BrowserRouter, Link, Route, Routes } from 'react-router';
+import { z } from 'zod';
 import { Shell } from './components/Shell.tsx';
 import { AuthProvider, Protected } from './lib/auth.tsx';
 import { AdminLeads } from './pages/AdminLeads.tsx';
 import { AuthPage } from './pages/AuthPage.tsx';
 import { Landing } from './pages/Landing.tsx';
 import { Studio } from './pages/Studio.tsx';
+
+// Sayt CSP qoidasi eval'ni taqiqlaydi, zod uni tekshirib ham ko'rmasin.
+z.config({ jitless: true });
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
