@@ -33,6 +33,6 @@ Production'da cookie faqat HTTPS orqali ishlaydi. Proksi ortida `TRUST_PROXY` ni
 ### Cloudflare
 Sayt va API bitta Worker'da ishlaydi (`apps/web/cloudflare.config.ts`). Express ilovasi Durable Object ichida, MongoDB esa tashqarida (masalan, Atlas) turadi.
 
-`main` ga har bir push Cloudflare Workers Builds orqali avtomatik joylanadi (joylash buyrug'i: `npm run deploy -w @app/web`).
+`main` ga har bir push Cloudflare Workers Builds orqali avtomatik joylanadi (joylash buyrug'i: `npm run deploy -w @app/web -- --force`; panelda kod yoki sozlama emas, faqat Secret o'zgartiriladi).
 
 `MONGODB_URI` ni Cloudflare panelida Worker sozlamalariga Secret sifatida qo'shing; kodga yoki repoga yozmang.
